@@ -6,8 +6,8 @@ End-to-end exploratory data analysis on 4 years of retail sales data to uncover 
 
 ## Live Links
 
-- GitHub Pages: PASTE-YOUR-GITHUB-PAGES-LINK-HERE
-- Kaggle Notebook: PASTE-YOUR-KAGGLE-NOTEBOOK-LINK-HERE
+- GitHub Pages: https://litla8.github.io/retail-sales-analysis/
+- Kaggle Notebook: https://www.kaggle.com/code/lalitraos/sales-dashboard
 
 🎯 Objectives
 
@@ -113,4 +113,4 @@ Lalit Rao — [https://github.com/Litla8](https://github.com/Litla8)
 
 📜 Certificate
 
-[View Certificate](certificates/retail-sales-certificate.pdf)
+[View Certificate]C:\Users\Lalit Rao\OneDrive\Desktop\retail_sales_analysis\certificate
